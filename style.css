@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.bg-custom {
+  background-color: #0d47a1;
+}
+
+header nav a {
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+  color: #00c853;
+}
+
+.btn-primary {
+  background-color: #0d47a1;
+  border: none;
+  font-weight: bold;
+  color: #fff;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #1565c0;
+}
+
+.btn-outline-primary {
+  border: 2px solid #0d47a1;
+  color: #0d47a1;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d47a1;
+  color: #fff;
+}
+
+.text-section {
+  background-color: #ffffff;
+  padding: 60px;
+}
+
+.text-section p {
+  font-size: 1.5rem;
+  line-height: 1.7;
+  color: #000;
+}
+
+main .object-fit-cover {
+  object-fit: cover;
+  height: 100%;
+}
+
+.intro-title {
+  background-color: #e3f2fd;
+  border-bottom: 3px solid #0d47a1;
+  padding: 48px 0;
+}
+
+.intro-title h1 {
+ font-size: 2.2rem;
+ font-style: italic;
+ color: #333;
+
+}
+
+.intro-title p {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #333;
+}
+
+.info-extra {
+  background-color: #f1f8e9;
+}
+
+.cuadro-texto {
+  font-size: 1.1rem;
+  color: #000;
+  border-left: 5px solid #00c853;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.cuadro-texto:hover {
+  transform: scale(1.02);
+}
+
+.ayuda-contacto h2,
+.ayuda-contacto h5 {
+  color: #0d47a1;
+}
+
+.ayuda-contacto p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.ayuda-contacto a {
+  text-decoration: none;
+  color: #0d47a1;
+}
+
+.ayuda-contacto a:hover {
+  text-decoration: underline;
+  color: #00c853;
+}
+
+.ayuda-contacto i {
+  color: #0d47a1;
+}
+
+.ayuda-contacto .btn-primary {
+  background-color: #00c853;
+  border: none;
+  font-weight: bold;
+}
+
+.ayuda-contacto .btn-primary:hover {
+  background-color: #00b342;
+}
+
+footer {
+  background-color: #0d47a1;
+  color: white;
+  margin-top: auto;
+}
+
+footer h5 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+footer p,
+footer li a {
+  color: #cfd8dc;
+  font-size: 0.95rem;
+}
+
+footer li {
+  margin-bottom: 10px;
+}
+
+footer a:hover {
+  color: #00c853;
+  text-decoration: underline;
+}
+
+footer .social-icons a {
+  color: white;
+  font-size: 1.2rem;
+  margin-right: 15px;
+  transition: color 0.3s ease-in-out;
+}
+
+footer .social-icons a:hover {
+  color: #00c853;
+}
+
+footer hr {
+  border-top: 1px solid #90a4ae;
+}

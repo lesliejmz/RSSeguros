@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seguro de Vida | RS Seguros</title>
+  
+  <!-- Hojas de estilo externas -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  
+  <!-- Estilos internos -->
+  <style>
+    .seguro-vida {
+      background-color: #f8f9fa;
+    }
+
+    .vida-beneficios {
+      background-color: #ffffff;
+    }
+
+    .casos-vida {
+      background-color: #f0f8ff;
+    }
+
+    .card-beneficio {
+      transition: transform 0.3s ease;
+    }
+
+    .card-beneficio:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .btn-cotizar {
+      background-color: #1e3d95;
+      color: white;
+      padding: 12px 30px;
+      font-weight: bold;
+    }
+
+    .btn-cotizar:hover {
+      background-color: #0b2c73;
+      color: white;
+    }
+
+    .img-recortada {
+      max-height: 800px;
+      object-fit: cover;
+    }
+
+    @media (max-width: 1000px) {
+      .beneficios-container {
+        padding: 0 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="bg-custom text-white py-3 px-4 d-flex justify-content-between align-items-center">
+    <div class="d-flex align-items-center">
+      <img src="../../assets/logo.jpg" alt="RS Seguros Logo" style="height: 50px;">
+      <span class="ms-3 fw-bold">"Tu seguridad, nuestra fortaleza"</span>
+    </div>
+    <nav>
+      <a href="../../index.html" class="text-white mx-3 text-decoration-none">Inicio</a>
+      <a href="../../seguros.html" class="text-white mx-3 text-decoration-none">Seguros</a>
+      <a href="../../conocenos.html" class="text-white mx-3 text-decoration-none">Conócenos</a>
+      <a href="../../contacto.html" class="btn btn-success rounded-pill text-dark fw-bold px-4">Contáctanos</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <!-- Sección hero -->
+    <section class="container py-5 text-center">
+      <div style="font-size: 3.5rem; color: #1e3d95;">
+        <i class="fas fa-users"></i>
+      </div>
+      <h1 class="fw-bold mt-3 mb-4">Seguro de Vida</h1>
+    </section>
+
+    <!-- Sección principal -->
+    <section class="seguro-vida container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-7 mb-4 mb-lg-0">
+          <h2 class="fw-bold mb-4 text-primary">Seguro de Vida</h2>
+          <p class="fs-5 text-dark">
+            Un seguro de vida es un respaldo económico para tus seres queridos, garantizando su estabilidad financiera ante situaciones imprevistas como fallecimiento o invalidez.
+          </p>
+          <p class="fs-5 text-dark">
+            Su propósito es preservar el estilo de vida de quienes dependen de ti, cubriendo gastos médicos, deudas, educación o cualquier necesidad esencial. Con RS Seguros, aseguras más que dinero: das tranquilidad y futuro.
+          </p>
+          <a href="../../contacto.html" class="btn btn-cotizar btn-lg mt-3 px-4 rounded-pill">
+            Cotiza tu seguro de vida ahora
+          </a>
+        </div>
+        <div class="col-lg-5 mt-4 mt-lg-0">
+          <img src="/assets/familia1.jpg" alt="Familia protegida" class="img-fluid rounded shadow-sm">
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de beneficios -->
+    <section class="vida-beneficios py-5">
+      <div class="container beneficios-container">
+        <div class="row justify-content-center g-4">
+          <div class="col-md-4">
+            <div class="card text-dark p-4 h-100 rounded-4 bg-info-subtle card-beneficio">
+              <h5 class="fw-semibold mb-3">Cobertura</h5>
+              <ul class="mb-3">
+                <li>Gastos funerarios</li>
+                <li>Liquidación de deudas</li>
+                <li>Sustitución de ingresos perdidos</li>
+                <li>Fondos para educación de hijos</li>
+              </ul>
+              <p class="mt-2 fst-italic">"No se trata solo de un contrato, sino de un acto de responsabilidad y cariño."</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card text-white bg-primary p-4 h-100 rounded-4 card-beneficio">
+              <h5 class="fw-semibold mb-3">Beneficios Clave</h5>
+              <p>
+                Brinda protección financiera, tranquilidad emocional y flexibilidad,
+                además de facilitar la planificación patrimonial para asegurar el bienestar
+                de tus seres queridos.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card text-dark p-4 h-100 rounded-4 bg-info-subtle card-beneficio">
+              <h5 class="fw-bold">Protección Familiar</h5>
+              <p class="mb-3">El Respaldo que Tu Amor Merece</p>
+              <p>
+                Porque se trata de garantizar la estabilidad de tu familia si tú faltas,
+                no solo de un papel. La protección asegura que puedan mantener su estilo
+                de vida, cubrir gastos esenciales y evitar cargas económicas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de casos de vida -->
+    <section class="casos-vida container py-5">
+      <div class="row align-items-start">
+        <!-- Texto -->
+        <div class="col-lg-7">
+          <h4 class="fw-bold mb-4">"Carlos: La Decisión que lo Cambió Todo"</h4>
+
+          <p><strong>"El precio de no estar protegidos: La historia que Ana nunca pensó vivir"</strong><br>
+           Ana enviudó hace un año y, como el 80% de los mexicanos, su esposo no tenía seguro de vida. Ella creía que era un gasto innecesario, hasta que le tocó enfrentar la realidad sola. En solo tres meses tuvo que vender su casa, sus hijos cambiaron a una escuela pública y ahora trabaja 14 horas al día como empleada doméstica para mantenerlos. “Si hubiéramos tenido ese respaldo, todo sería distinto”, me dijo.
+          </p>
+
+          <p class="mt-4"><strong>"La decisión que salvó a su familia: Cómo un seguro le dio paz en medio del caos"</strong><br>
+         Carlos contrató un seguro de vida cuando nació su hijo, sin imaginar que años después sería diagnosticado con cáncer. Hoy, gracias a su plan, recibe $50,000 mensuales que cubren sus tratamientos, su esposa pudo dejar su segundo trabajo para cuidar de él, y su hijo continúa en su escuela privada. Su familia puede enfocarse en su recuperación, no en las deudas.
+          </p>
+
+          <a href="../../contacto.html" class="btn btn-cotizar mt-4 px-4 rounded-pill">
+            Solicita una cotización, habla con un asesor
+          </a>
+        </div>
+
+        <!-- Imagen -->
+        <div class="col-lg-5 mt-4 mt-lg-0">
+          <img src="/assets/vida12.jpg" alt="auto chocado" class="img-fluid rounded shadow-sm img-recortada">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5>Sobre nosotros</h5>
+          <p>RS Seguros es tu aliado en protección y tranquilidad. Con más de 14 años de experiencia, brindamos soluciones reales para familias y empresas.</p>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <h5>Enlaces rápidos</h5>
+          <ul class="list-unstyled">
+            <li><a href="../../index.html" class="text-white text-decoration-none">Inicio</a></li>
+            <li><a href="../../conocenos.html" class="text-white text-decoration-none">Conócenos</a></li>
+            <li><a href="../../seguros.html" class="text-white text-decoration-none">Seguros</a></li>
+            <li><a href="../../contacto.html" class="text-white text-decoration-none">Contáctanos</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-4">
+          <h5>Síguenos</h5>
+          <div class="fs-4">
+            <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <hr class="bg-light">
+      <p class="text-center text-secondary mb-0">&copy; <span id="year"></span> RS SEGUROS</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

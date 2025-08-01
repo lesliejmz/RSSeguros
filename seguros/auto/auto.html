@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seguro de Auto | RS Seguros</title>
+  
+  <!-- Hojas de estilo externas -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  
+  <!-- Estilos internos -->
+  <style>
+    .auto-section-title {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 2.5rem;
+      margin-top: 2rem;
+    }
+    
+    .auto-info-blocks-wrapper {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+    
+    .auto-info-blocks {
+      width: 100%;
+      max-width: 800px;
+      text-align: left;
+    }
+    
+    .auto-info-blocks h5 {
+      color: #1e3d95;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+    
+    .auto-image-cta-full {
+      position: relative;
+      width: 100vw;
+      left: 50%;
+      right: 50%;
+      margin-left: -50vw;
+      margin-right: -50vw;
+      border-radius: 0;
+      overflow: hidden;
+      box-shadow: 0 2px 16px rgba(30, 61, 149, 0.10);
+      margin-bottom: 2rem;
+    }
+    
+    .auto-image-cta-full img {
+      width: 100vw;
+      height: 270px;
+      object-fit: cover;
+      display: block;
+    }
+    
+    .auto-image-cta-full .btn {
+      position: absolute;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%);
+      z-index: 2;
+      min-width: 270px;
+      font-size: 1rem;
+    }
+    
+    .porque-rs {
+      background-color: #9ed6fb;
+      color: #000;
+    }
+    
+    .porque-rs h2 {
+      color: #000;
+    }
+    
+    .porque-rs p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    
+    .btn-auto {
+      background-color: #203d91;
+      color: white;
+      padding: 10px 30px;
+      border-radius: 5px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+    }
+    
+    .btn-auto:hover {
+      background-color: #0b2c73;
+      color: white;
+    }
+    
+    .casos-vida {
+      background-color: #ffffff;
+      color: #000;
+    }
+    
+    .casos-vida h4 {
+      color: #000;
+    }
+    
+    .btn-asesor {
+      background-color: #203d91;
+      color: white;
+      padding: 10px 30px;
+      border-radius: 4px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    
+    .btn-asesor:hover {
+      background-color: #0b2c73;
+      color: white;
+    }
+    
+    @media (max-width: 767px) {
+      .auto-image-cta-full img {
+        height: 150px;
+      }
+      
+      .auto-section-title {
+        font-size: 1.3rem;
+      }
+      
+      .auto-info-blocks {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="bg-custom text-white py-3 px-4 d-flex justify-content-between align-items-center">
+    <div class="d-flex align-items-center">
+      <img src="../../assets/logo.jpg" alt="RS Seguros Logo" style="height: 50px;">
+      <span class="ms-3 fw-bold">"Tu seguridad, nuestra fortaleza"</span>
+    </div>
+    <nav>
+      <a href="../../index.html" class="text-white mx-3 text-decoration-none">Inicio</a>
+      <a href="../../seguros.html" class="text-white mx-3 text-decoration-none">Seguros</a>
+      <a href="../../conocenos.html" class="text-white mx-3 text-decoration-none">Conócenos</a>
+      <a href="../../contacto.html" class="btn btn-success rounded-pill text-dark fw-bold px-4">Contáctanos</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <!-- Sección principal -->
+    <section class="container py-4">
+      <h1 class="auto-section-title">Tu tranquilidad sobre ruedas empieza con RS Seguros</h1>
+      
+      <div class="auto-info-blocks-wrapper">
+        <div class="auto-info-blocks">
+          <div class="mb-4">
+            <h5>¿Por qué es importante para ti?</h5>
+            <p>Protege tu auto, tus pasajeros y tu bolsillo ante accidentes, robos o daños imprevistos.</p>
+          </div>
+          
+          <div class="mb-4">
+            <h5>¿A quién protege?</h5>
+            <ul>
+              <li>Conductor, ocupantes y terceros</li>
+              <li>Vehículo ante colisiones, robo, incendio o eventos naturales</li>
+            </ul>
+          </div>
+          
+          <div class="mb-4">
+            <h5>Accesibilidad:</h5>
+            <ul>
+              <li>Cuatro planes: Básico, Limitado, Amplio, Máster</li>
+              <li>Contratación ágil y cotización en línea</li>
+            </ul>
+          </div>
+          
+          <div class="mb-4">
+            <h5>¿Qué lo hace diferente?</h5>
+            <ul>
+              <li>Asistencia vial 24/7 y defensa legal incluidos</li>
+              <li>Cobertura en EUA y Canadá, con deducible nulo por robo total</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección "Por qué elegir RS Seguros" -->
+    <section class="porque-rs py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">¿Por qué elegir el seguro de Auto en RS Seguros?</h2>
+        
+        <div class="row text-center">
+          <div class="col-md-6 mb-4">
+            <img src="/assets/icono1.png" alt="Auto protegido" class="img-fluid mb-3" style="max-height: 100px;">
+            <p>Protegemos al conductor, tu coche, a los pasajeros<br>y a terceras personas.</p>
+          </div>
+          
+          <div class="col-md-6 mb-4">
+            <img src="/assets/icono4.png" alt="Cobertura total" class="img-fluid mb-3" style="max-height: 100px;">
+            <p>Ofrecemos cobertura para daños materiales,<br>robo, gastos médicos y responsabilidad civil<br>por daños a terceros.</p>
+          </div>
+          
+          <div class="col-md-6 mb-4">
+            <img src="/assets/icono2.png" alt="Asesoría legal" class="img-fluid mb-3" style="max-height: 100px;">
+            <p>Recibe asesoría legal cuando hayas<br>tenido un accidente de auto.</p>
+          </div>
+          
+          <div class="col-md-6 mb-4">
+            <img src="/assets/icono2.png" alt="Asistencia siniestro" class="img-fluid mb-3" style="max-height: 100px;">
+            <p>Brindamos asistencia en caso de siniestro,<br>a través de nuestra App Cliente Allianz y por vía<br>telefónica.</p>
+          </div>
+        </div>
+        
+        <div class="text-center mt-4">
+          <p class="mb-3">¿Tienes alguna duda? Nosotros te ayudamos</p>
+          <a href="contacto.html" class="btn btn-auto">Solicita una cotización, habla con un asesor</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner con CTA -->
+    <div class="auto-image-cta-full">
+      <img src="../../assets/fondo.jpg" alt="Seguro de Auto">
+      <a href="../../contacto.html" class="btn btn-primary btn-lg rounded-pill">Solicita una cotización, habla con un asesor</a>
+    </div>
+
+    <!-- Sección de casos de vida -->
+    <section class="casos-vida container py-5">
+      <div class="row align-items-start">
+        <!-- Texto -->
+        <div class="col-lg-7">
+          <h4 class="fw-bold mb-4">"Lo que nadie cuenta, pero todos deberían saber"</h4>
+
+          <p>🌟 <strong>Claudia, protegida gracias a su seguro de auto</strong><br>
+          Claudia decidió contratar su seguro de auto con RS Seguros porque quería estar preparada ante cualquier eventualidad. Un día, mientras iba al trabajo, sufrió un choque leve causado por otro conductor. Gracias a su seguro, no tuvo que preocuparse por los costos de reparación ni por los gastos médicos menores que sufrió. Además, la asistencia vial la ayudó a movilizarse rápidamente. Claudia pudo continuar con su vida normal sin afectar su bolsillo ni su tranquilidad.</p>
+
+          <p class="mt-4">🌟 <strong>Luis, sin seguro y enfrentando grandes pérdidas</strong><br>
+          Luis no contrató un seguro para su auto, pensando que no lo necesitaría. Sin embargo, un día sufrió un accidente donde el daño a su vehículo fue considerable y él tuvo que pagar de su bolsillo todas las reparaciones y gastos médicos. Esto le causó un fuerte impacto económico y lo obligó a endeudarse. Además, estuvo varios días sin poder usar su auto, lo que complicó sus actividades diarias. Luis aprendió de la forma difícil la importancia de contar con un seguro.</p>
+
+          <a href="contacto.html" class="btn btn-asesor mt-4">Solicita una cotización, habla con un asesor</a>
+        </div>
+
+        <!-- Imagen -->
+        <div class="col-lg-5 mt-4 mt-lg-0">
+          <img src="/assets/auto.jpg" alt="Seguro de Auto" class="img-fluid rounded shadow-sm">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5>Sobre nosotros</h5>
+          <p>RS Seguros es tu aliado en protección y tranquilidad. Con más de 14 años de experiencia, brindamos soluciones reales para familias y empresas.</p>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <h5>Enlaces rápidos</h5>
+          <ul class="list-unstyled">
+            <li><a href="../../index.html" class="text-white text-decoration-none">Inicio</a></li>
+            <li><a href="../../conocenos.html" class="text-white text-decoration-none">Conócenos</a></li>
+            <li><a href="../../seguros.html" class="text-white text-decoration-none">Seguros</a></li>
+            <li><a href="../../contacto.html" class="text-white text-decoration-none">Contáctanos</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-4">
+          <h5>Síguenos</h5>
+          <div>
+            <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <hr class="bg-light">
+      <p class="text-center text-secondary mb-0">&copy; <span id="year"></span> RS SEGUROS</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
